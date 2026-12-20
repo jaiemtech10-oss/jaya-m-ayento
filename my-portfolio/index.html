@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#060608" />
+  <meta name="description" content="The personal portfolio of Jaya M. Ayento — EmTech Smart Solutions 2026." />
+
+  <title>Jaya M. Ayento | Portfolio</title>
+
+  <!-- Editorial & Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <span class="preloader-kicker">EMTECH SMART SOLUTIONS · 2026</span>
+    <div class="preloader-title">Jaya M. Ayento</div>
+    <div class="preloader-bar">
+      <div class="preloader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Ambient Generative Silk & Gold Dust Canvas -->
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- =====================================
+       NAVIGATION
+  ====================================== -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="brand">
+        JAYA<span>.</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#works">Works</a>
+        <a href="#experience">Organizations</a>
+        <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =====================================
+         HOME / HERO SECTION
+    ====================================== -->
+    <section class="hero section" id="home">
+      <div class="container">
+        <div class="hero-topline reveal">
+          <span>EMTECH SMART SOLUTIONS — 2026</span>
+          <span class="availability">
+            <i></i>
+            Open to opportunities
+          </span>
+        </div>
+
+        <div class="hero-grid">
+          <!-- LEFT SIDE: HERO TEXT -->
+          <div class="hero-content reveal">
+            <p class="hello-script">Hello, I'm</p>
+
+            <h1>
+              JAYA M.
+              <span class="surname">Ayento</span>
+            </h1>
+
+            <p class="hero-description">
+              Continuously learning, creating, and growing. I transform knowledge and
+              imagination into meaningful digital experiences that inspire, connect, and
+              make an impact.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#works" class="primary-button">
+                Explore My Work ↗
+              </a>
+
+              <button
+                type="button"
+                class="secondary-button"
+                data-open-project
+              >
+                Start a Project <span>↗</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE: HERO PORTRAIT -->
+          <div class="hero-visual reveal">
+            <span class="visual-label visual-label-left">
+              DREAMS<br />
+              INTO<br />
+              <strong>CREATION.</strong>
+            </span>
+
+            <img
+              class="portrait-image"
+              src="./images/jaya-portrait.png"
+              alt="Portrait of Jaya M. Ayento"
+              loading="eager"
+            />
+
+            <span class="visual-label visual-label-right">
+              CREATIVITY / 001
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         ABOUT ME
+    ====================================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <p class="eyebrow reveal">01 / GET TO KNOW ME</p>
+
+        <div class="section-heading reveal">
+          <h2>About <span>Me.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-copy spotlight-card reveal">
+            <div class="about-card-heading">
+              <span class="about-card-index">01 / MY OUTLOOK</span>
+              <span class="about-card-symbol" aria-hidden="true">✳</span>
+            </div>
+            <p class="about-intro">
+              A curious learner with a passion for creativity, technology, and meaningful ideas.
+            </p>
+            <h3>Turning ideas into something meaningful.</h3>
+            <p>
+              I believe that every great creation begins with curiosity. I enjoy discovering
+              new things, learning different skills, and exploring how technology can bring
+              ideas to life.
+            </p>
+            <p>
+              My goal is to keep improving, embrace new challenges, and create work that
+              communicates a purpose and leaves a positive impression.
+            </p>
+          </article>
+
+          <article class="about-highlight spotlight-card reveal">
+            <button
+              class="about-folder-toggle"
+              id="aboutApproachToggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="aboutApproachPanel"
+            >
+              <span class="about-card-heading">
+                <span class="about-card-index">02 / MY APPROACH</span>
+                <span class="about-card-symbol" aria-hidden="true">✦</span>
+              </span>
+              <span class="about-folder-title">
+                <span class="about-folder-title-text">From curiosity to impact.</span>
+                <span class="about-folder-chevron" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div
+              class="about-folder-panel"
+              id="aboutApproachPanel"
+              aria-hidden="true"
+              inert
+            >
+              <div class="about-folder-inner">
+                <ol class="about-steps">
+                  <li class="about-step">
+                    <span class="about-step-index">01</span>
+                    <div>
+                      <h4>Learn</h4>
+                      <p>Stay curious and open to new perspectives.</p>
+                    </div>
+                  </li>
+                  <li class="about-step">
+                    <span class="about-step-index">02</span>
+                    <div>
+                      <h4>Create</h4>
+                      <p>Turn ideas into thoughtful digital experiences.</p>
+                    </div>
+                  </li>
+                  <li class="about-step">
+                    <span class="about-step-index">03</span>
+                    <div>
+                      <h4>Grow</h4>
+                      <p>Use every challenge as a chance to improve.</p>
+                    </div>
+                  </li>
+                  <li class="about-step">
+                    <span class="about-step-index">04</span>
+                    <div>
+                      <h4>Make an impact</h4>
+                      <p>Create work that inspires and leaves a positive mark.</p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         SKILLS
+    ====================================== -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <p class="eyebrow reveal">02 / WHAT I BRING</p>
+
+        <div class="section-heading reveal">
+          <h2>Skills &amp; <span>Strengths.</span></h2>
+          <p>Things I continue to develop through learning and experience.</p>
+        </div>
+
+        <div class="skills-carousel reveal">
+          <div
+            class="skills-deck"
+            id="skillsDeck"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Skills and strengths"
+            tabindex="0"
+          >
+            <article
+              class="skill-card spotlight-card"
+              data-state="active"
+              role="group"
+              aria-roledescription="slide"
+              aria-label="1 of 5"
+            >
+              <span>01</span>
+              <h3>Creativity</h3>
+              <p>Developing fresh ideas and thoughtful approaches.</p>
+            </article>
+
+            <article
+              class="skill-card spotlight-card"
+              data-state="next"
+              aria-hidden="true"
+              role="group"
+              aria-roledescription="slide"
+              aria-label="2 of 5"
+            >
+              <span>02</span>
+              <h3>Communication</h3>
+              <p>Sharing ideas clearly and working with others.</p>
+            </article>
+
+            <article
+              class="skill-card spotlight-card"
+              data-state="next-two"
+              aria-hidden="true"
+              role="group"
+              aria-roledescription="slide"
+              aria-label="3 of 5"
+            >
+              <span>03</span>
+              <h3>Problem Solving</h3>
+              <p>Exploring solutions with patience and curiosity.</p>
+            </article>
+
+            <article
+              class="skill-card spotlight-card"
+              data-state="hidden"
+              aria-hidden="true"
+              role="group"
+              aria-roledescription="slide"
+              aria-label="4 of 5"
+            >
+              <span>04</span>
+              <h3>Digital Skills</h3>
+              <p>Learning and working with digital tools and technology.</p>
+            </article>
+
+            <article
+              class="skill-card spotlight-card"
+              data-state="hidden"
+              aria-hidden="true"
+              role="group"
+              aria-roledescription="slide"
+              aria-label="5 of 5"
+            >
+              <span>05</span>
+              <h3>Adaptability</h3>
+              <p>Staying open to change, challenges, and new knowledge.</p>
+            </article>
+          </div>
+          <div class="skills-carousel-controls">
+            <button type="button" class="skill-nav-button" id="previousSkill" aria-label="Previous skill">←</button>
+            <span class="skills-counter" id="skillsCounter" aria-live="polite">01 / 05</span>
+            <button type="button" class="skill-nav-button" id="nextSkill" aria-label="Next skill">→</button>
+          </div>
+          <p class="skills-swipe-hint">Swipe or drag the cards to explore</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         SELECTED WORKS
+    ====================================== -->
+    <section class="section works-section" id="works">
+      <div class="container">
+        <p class="eyebrow reveal">03 / MY CREATIVE PROJECTS</p>
+
+        <div class="section-heading reveal">
+          <h2>Selected <span>Works.</span></h2>
+          <p>
+            A collection of my digital creations, web development projects, and creative explorations.
+          </p>
+        </div>
+
+        <div class="works-grid">
+          <!-- 01: PERSONAL DIGITAL PORTFOLIO -->
+          <a
+            href="https://stackblitzstarterstbbvf8mx-wbc3--8080--9d3f0376.local-corp.webcontainer.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="work-card spotlight-card reveal"
+            aria-label="Visit my personal digital portfolio"
+          >
+            <div class="work-art art-one">
+              <span class="work-number">01</span>
+              <div class="platform-logo stackblitz-logo">
+                <div class="platform-icon stackblitz-icon">ϟ</div>
+                <h3>StackBlitz</h3>
+                <p>BUILD · CREATE · DEVELOP</p>
+              </div>
+              <div class="work-overlay">
+                <span>VISIT PORTFOLIO ↗</span>
+              </div>
+            </div>
+
+            <div class="work-info">
+              <p class="card-category">DIGITAL / WEB DEVELOPMENT</p>
+              <h4>Personal Digital Portfolio</h4>
+              <p>
+                My personal website showcasing my skills, experiences, achievements, and
+                creative journey through digital design and web development.
+              </p>
+              <span class="work-link">Visit Website ↗</span>
+            </div>
+          </a>
+
+          <!-- 02: BEHANCE DIGITAL DESIGN -->
+          <a
+            href="https://www.behance.net/gallery/259458741/TRUMPOUT"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="work-card spotlight-card reveal"
+            aria-label="View my TRUMPOUT digital design on Behance"
+          >
+            <div class="work-art art-two">
+              <span class="work-number">02</span>
+              <div class="platform-logo behance-logo">
+                <div class="platform-icon behance-icon">Bē</div>
+                <h3>Behance</h3>
+                <p>DESIGN · INSPIRE · CREATE</p>
+              </div>
+              <div class="work-overlay">
+                <span>VIEW ON BEHANCE ↗</span>
+              </div>
+            </div>
+
+            <div class="work-info">
+              <p class="card-category">DIGITAL / CREATIVE DESIGN</p>
+              <h4>TRUMPOUT — Digital Design</h4>
+              <p>
+                A creative digital design project showcasing my visual exploration, design
+                approach, and creativity.
+              </p>
+              <span class="work-link">View on Behance ↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         ORGANIZATIONS
+    ====================================== -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <p class="eyebrow reveal">04 / COMMUNITIES &amp; CONNECTIONS</p>
+
+        <div class="section-heading reveal">
+          <h2>Where I <span>Belong.</span></h2>
+          <p>Organizations and communities that are part of my journey.</p>
+        </div>
+
+        <div class="organization-grid">
+          <!-- RHYTHMICS DANCE CLUB -->
+          <article class="organization-card spotlight-card reveal">
+            <div class="org-media facebook-video">
+              <iframe
+                src="https://www.facebook.com/plugins/video.php?height=315&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1631335768774526%2F&show_text=false&width=560"
+                title="RhythmICS Dance Club video"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <span class="org-number">01 / ORGANIZATION</span>
+            <div class="org-icon">✳</div>
+            <h3>RhythmICS Dance Club</h3>
+            <p>
+              A community where creativity, movement, teamwork, and self-expression come together.
+            </p>
+            <a
+              class="org-link"
+              href="https://www.facebook.com/profile.php?id=61567155147798"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit Organization ↗
+            </a>
+          </article>
+
+          <!-- SUPREME BUILDER ORGANIZATION -->
+          <article class="organization-card spotlight-card reveal">
+            <div class="org-media facebook-video">
+              <iframe
+                src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D122130935462975728%26set%3Da.122109209600975728&show_text=false&width=500"
+                title="Supreme Builder Organization post"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <span class="org-number">02 / ORGANIZATION</span>
+            <div class="org-icon">✦</div>
+            <h3>Supreme Builder Organization</h3>
+            <p>
+              A community that represents participation, collaboration, and personal growth.
+            </p>
+            <a
+              class="org-link"
+              href="https://www.facebook.com/profile.php?id=61579271867632"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit Organization ↗
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         INSPIRATIONAL QUOTE
+    ====================================== -->
+    <section class="quote-section">
+      <div class="quote-container reveal">
+        <span class="quote-symbol">“</span>
+        <p class="quote-text">
+          Every idea begins with imagination. Every great creation begins with the courage
+          to make it real.
+        </p>
+        <div class="quote-line"></div>
+        <span class="quote-author">A REMINDER TO KEEP CREATING</span>
+      </div>
+    </section>
+
+    <!-- =====================================
+         CONTACT
+    ====================================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-content reveal">
+        <p class="eyebrow">05 / LET'S CONNECT</p>
+
+        <h2>
+          Have an idea?<br />
+          <span>Let's make it happen.</span>
+        </h2>
+
+        <p>
+          Every meaningful project starts with a conversation. Whether it's an opportunity,
+          collaboration, or simply a hello, I'd love to hear from you.
+        </p>
+
+        <div class="social-links">
+          <a
+            href="https://www.facebook.com/ayokosayobaduyka"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link spotlight-card"
+          >
+            <span class="social-icon">f</span>
+            <span>Facebook</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/_jaicks?gwpx=aWhlOHpwbG5yaWR3"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link spotlight-card"
+          >
+            <span class="social-icon">◎</span>
+            <span>Instagram</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a
+            href="tel:+639920407002"
+            class="social-link spotlight-card"
+          >
+            <span class="social-icon">✆</span>
+            <span>Phone Number</span>
+            <span class="social-arrow">↗</span>
+          </a>
+        </div>
+
+        <a
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=jaiemtech10@gmail.com"
+          class="primary-button email-button"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Send Me an Email ↗
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+  <footer class="site-footer reveal">
+    <div class="container footer-inner">
+      <a href="#home" class="brand">JAYA<span>.</span></a>
+      <p>© 2026 Jaya M. Ayento. All rights reserved.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- =====================================
+       START A PROJECT MODAL
+  ====================================== -->
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-project></div>
+
+    <section
+      class="modal-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <button
+        class="modal-close"
+        type="button"
+        aria-label="Close project form"
+        data-close-project
+      >
+        ×
+      </button>
+
+      <p class="eyebrow">LET'S WORK TOGETHER</p>
+      <h2 id="modalTitle">Start a <span>Project.</span></h2>
+      <p class="modal-description">
+        Have an idea in mind? Tell me about it and let's start a conversation.
+      </p>
+
+      <form
+        id="projectForm"
+        action="https://formsubmit.co/ajax/jaiemtech10@gmail.com"
+        method="POST"
+      >
+        <input type="hidden" name="_subject" value="New Project Inquiry - Portfolio" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="true" />
+
+        <label for="clientName">Your Name</label>
+        <input
+          id="clientName"
+          name="name"
+          type="text"
+          placeholder="Enter your name"
+          autocomplete="name"
+          required
+        />
+
+        <label for="clientEmail">Email Address</label>
+        <input
+          id="clientEmail"
+          name="email"
+          type="email"
+          placeholder="Your email"
+          autocomplete="email"
+          required
+        />
+
+        <label for="projectType">Project Type</label>
+        <select id="projectType" name="projectType" required>
+          <option value="">Choose a project</option>
+          <option value="Website / Portfolio">Website / Portfolio</option>
+          <option value="Graphic Design">Graphic Design</option>
+          <option value="Creative Collaboration">Creative Collaboration</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="projectMessage">Your Idea</label>
+        <textarea
+          id="projectMessage"
+          name="message"
+          rows="4"
+          placeholder="Tell me about your project..."
+          required
+        ></textarea>
+
+        <button type="submit" class="primary-button submit-button">
+          Submit Inquiry ↗
+        </button>
+
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+</body>
+</html>
